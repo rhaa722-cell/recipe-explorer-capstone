@@ -1,0 +1,95 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* Dark mode */
+html.dark body {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background: #1e293b;
+  color: #e2e8f0;
+  border-color: #475569;
+}
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #94a3b8;
+}
+html.dark .border {
+  border-color: #475569;
+}
+html.dark .bg-red-100 {
+  background: #7f1d1d;
+}
+html.dark .bg-gray-100,
+html.dark .bg-gray-200 {
+  background: #334155;
+}
+
+/* Navigation */
+.nav-active {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+html.dark .nav-active {
+  background: #e2e8f0;
+  color: #0f172a;
+  border-color: #e2e8f0;
+}
+
+/* Skip link (keyboard users) */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: #fff;
+  color: #000;
+  padding: 0.5rem 0.75rem;
+  z-index: 50;
+}
+.skip-link:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+}
+
+/* Animations */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.page-enter {
+  animation: fade-up 0.35s ease both;
+}
+main .shadow-sm {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+main .shadow-sm:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Respect users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .page-enter {
+    animation: none;
+  }
+  main .shadow-sm {
+    transition: none;
+  }
+  main .shadow-sm:hover {
+    transform: none;
+  }
+}
