@@ -48,10 +48,10 @@ Checked with Lighthouse / PageSpeed Insights (mobile):
 
 | Category | Score |
 |----------|-------|
-| Performance | XX |
-| Accessibility | XX |
-| Best Practices | XX |
-| SEO | XX |
+| Performance | 84 |
+| Accessibility | 100 |
+| Best Practices | 100 |
+| SEO | 100 |
 
 Accessibility work: skip link, `main` and `nav` landmarks, labelled form fields and buttons, meaningful image alt text, visible focus, and animations disabled for users who prefer reduced motion.
 
